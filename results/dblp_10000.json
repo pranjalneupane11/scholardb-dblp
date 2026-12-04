@@ -1,0 +1,18 @@
+{
+  "input": "data\\dblp.xml.gz",
+  "limit": 10000,
+  "records_examined": 10000,
+  "inserted": 10000,
+  "duplicate": 0,
+  "invalid": 0,
+  "database_totals": {
+    "papers": 10000,
+    "scholars": 6230,
+    "venues": 53,
+    "paper_authors": 10803
+  },
+  "foreign_key_errors": 0,
+  "seconds": 0.41,
+  "records_per_second": 24388.91,
+  "database_bytes": 2048000
+}

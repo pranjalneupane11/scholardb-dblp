@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dblp>
+  <article key="example/a"><author>Alex Example</author><author>Sam Example</author><title>Streaming <i>XML</i> in Practice</title><year>2024</year><journal>Example Journal</journal></article>
+  <inproceedings key="example/b"><author>Alex Example</author><title>Data Pipelines</title><year>2025</year><booktitle>Example Conference</booktitle></inproceedings>
+  <article key="example/c"><author>Jamie Example</author><title>Missing Year Example</title><journal>Example Journal</journal></article>
+  <www key="homepages/example"><author>Alex Example</author><title>Home Page</title></www>
+</dblp>

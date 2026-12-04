@@ -1,0 +1,13 @@
+test_counts_and_nested_title (test_importer.ImportTests.test_counts_and_nested_title) ... ok
+test_external_resource_blocked (test_importer.ImportTests.test_external_resource_blocked) ... ok
+test_gzip_and_limit (test_importer.ImportTests.test_gzip_and_limit) ... ok
+test_local_dtd_entities (test_importer.ImportTests.test_local_dtd_entities) ... ok
+test_missing_key_is_skipped (test_importer.ImportTests.test_missing_key_is_skipped) ... ok
+test_repeat_is_idempotent (test_importer.ImportTests.test_repeat_is_idempotent) ... ok
+test_duplicate_publication_key_rejected (test_schema.SchemaTests.test_duplicate_publication_key_rejected) ... ok
+test_invalid_author_reference_rejected (test_schema.SchemaTests.test_invalid_author_reference_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.053s
+
+OK

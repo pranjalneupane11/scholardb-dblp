@@ -1,0 +1,18 @@
+{
+  "input": "data/practice.xml",
+  "limit": null,
+  "records_examined": 3,
+  "inserted": 3,
+  "duplicate": 0,
+  "invalid": 0,
+  "database_totals": {
+    "papers": 3,
+    "scholars": 3,
+    "venues": 2,
+    "paper_authors": 4
+  },
+  "foreign_key_errors": 0,
+  "seconds": 0.023,
+  "records_per_second": 132.56,
+  "database_bytes": 45056
+}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+data/dblp*.xml
+data/dblp*.gz
+data/dblp.dtd
+.env
