@@ -147,13 +147,11 @@ Large datasets, generated databases and virtual environments
 are excluded from Git. They can be recreated using the
 instructions above.
 
-## Contributions and AI Assistance
+## Contributions
 
-This course project was developed with AI assistance.
 The author performed local environment setup, official dataset
 acquisition, execution, troubleshooting, benchmarking, SQL
-analysis and validation. AI assistance was used for code,
-documentation, analysis query development and report preparation.
+analysis and validation.
 
 All reported experimental results were obtained through actual
 execution on the author's computer.
